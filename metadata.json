@@ -1,0 +1,6 @@
+{
+  "name": "Séculos Alfaiataria | Men's Club",
+  "description": "Alfaiataria masculina sob medida em Curitiba. Ternos, smokings, trajes de época e consultoria de estilo exclusiva com hora marcada e orçamento via Google Meet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
